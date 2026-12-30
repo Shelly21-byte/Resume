@@ -1,12 +1,22 @@
-# Resume
+# Shelly Sharma | Resume
 
-This repository contains my resume in PDF format, with versions tailored for different roles.
+Welcome! This repository contains my resumes, tailored for different types of opportunities.
 
-## Resumes
+## Resume Versions
 
-- [Non-technical resume](./Shelly_Sharma_Resume_NonTech.pdf)
-- [Technical-role resume](./Shelly_Sharma_Resume_TechRole.pdf)
+Choose the version that best matches the role you're applying for:
 
-## Contact
+| Resume | Best suited for | View / Download |
+|---|---|---|
+| **Technical Resume** | Data Analyst, BI Analyst, Power BI Developer, and other technical roles | [View Technical Resume](./Shelly_Sharma_Resume_TechRole.pdf) |
+| **Non-Technical Resume** | Growth, Business, Operations, and other non-technical roles | [View Non-Technical Resume](./Shelly_Sharma_Resume_NonTech.pdf) |
 
-For opportunities or questions, please contact me through my GitHub profile.
+Open a PDF to preview it on GitHub, or use the download option to save a copy.
+
+## Connect
+
+- [Portfolio](https://shelly-portfolio-three.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/sharma-shelly-s)
+- [GitHub](https://github.com/Shelly21-byte)
+
+Thanks for visiting!
